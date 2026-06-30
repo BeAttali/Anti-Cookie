@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Bloqueur de Cookies Automatique",
+  "version": "1.0",
+  "description": "Refuse automatiquement les bannières de cookies.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
