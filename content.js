@@ -102,6 +102,9 @@ const textesConfirmer = [
 // État global pour n'afficher la notification qu'une seule fois par page
 let notificationDejaAffichee = false;
 
+// État global pour éviter de rouvrir le panneau de gestion en boucle
+let panneauDejaOuvert = false;
+
 function afficherNotification(message) {
   if (notificationDejaAffichee) return;
   notificationDejaAffichee = true;
